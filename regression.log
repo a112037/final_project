@@ -1,0 +1,34 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        phot_g_mean_mag   R-squared:                       0.978
+Model:                            OLS   Adj. R-squared:                  0.978
+Method:                 Least Squares   F-statistic:                     5740.
+Date:                Sat, 26 Dec 2026   Prob (F-statistic):               0.00
+Time:                        18:30:00   Log-Likelihood:                -277.55
+No. Observations:                 396   AIC:                             563.1
+Df Residuals:                     392   BIC:                             579.0
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept     54.1968      3.851     14.074      0.000      46.626      61.768
+log_teff     -16.7783      0.648    -25.906      0.000     -18.052     -15.505
+logg           3.2283      0.329      9.799      0.000       2.581       3.876
+mh            -0.3129      0.137     -2.282      0.023      -0.583      -0.043
+==============================================================================
+Omnibus:                       94.263   Durbin-Watson:                   1.912
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              219.817
+Skew:                           1.192   Prob(JB):                     1.85e-48
+Kurtosis:                       5.763   Cond. No.                         954.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+
+
+====================VIF====================
+log_teff 13.91305304350972
+logg 13.562305896661742
+mh 1.2240311571602143

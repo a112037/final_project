@@ -1,0 +1,12 @@
+S05: 133.5 +- 1.2  pc (HST parallax)
+M11: 138   +- 6    pc (near infrared parallax)
+L09: 120.2 +- 1.45 pc (parallax)
+P05: 133.8 +- 3    pc (CMD MS fitting)
+Z04: 132 ± 4       pc (geometry) # distance to a binary in Pleiades
+
+
+center = SkyCoord("03:46:24.2", "+24:06:50", unit=(u.hourangle, u.deg))
+radius = 1 << u.deg
+dist = [120*u.pc, 145*u.pc]
+ruwe = 1.4
+
