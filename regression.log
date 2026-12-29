@@ -4,7 +4,7 @@ Dep. Variable:        phot_g_mean_mag   R-squared:                       0.978
 Model:                            OLS   Adj. R-squared:                  0.978
 Method:                 Least Squares   F-statistic:                     5740.
 Date:                Tue, 29 Dec 2026   Prob (F-statistic):               0.00
-Time:                        19:15:18   Log-Likelihood:                -277.55
+Time:                        20:18:53   Log-Likelihood:                -277.55
 No. Observations:                 396   AIC:                             563.1
 Df Residuals:                     392   BIC:                             579.0
 Df Model:                           3                                         
