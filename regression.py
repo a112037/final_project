@@ -4,8 +4,6 @@ import statsmodels.api as sm
 import statsmodels.formula.api as smf
 from statsmodels.stats.outliers_influence import variance_inflation_factor
 import matplotlib.pyplot as plt
-import scienceplots
-import utils
 
 def main():
     tab = Table.read("table_cleaned.txt", 
@@ -25,7 +23,6 @@ def main():
     for i, name in enumerate(X.columns):
         if name != "const":
             print(name, variance_inflation_factor(X.values, i))
-
 
 if __name__ == "__main__":
     main()
